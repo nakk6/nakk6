@@ -14,5 +14,9 @@ OCI（Oracle Cloud Infrastructure）を中心に、クラウドの構築で試�
 <tr><td><a href="https://inakacloud.com/posts/oci-nsg-not-reachable/">OCIでNSGを開けたのにつながらないとき｜ルート表・NSG・OSのファイアウォールを順に見る</a></td><td>ブログ</td></tr>
 <tr><td><a href="https://inakacloud.com/posts/cloudflare-ai-training-block/">CloudflareでAIの学習だけを断る｜無料プランのrobots.txtとContent Signals</a></td><td>ブログ</td></tr>
 <tr><td><a href="https://inakacloud.com/posts/aws-oci-differences/">AWSとOCIで動きが違う6つの点｜IAM・ネットワーク・OCPU</a></td><td>ブログ</td></tr>
+<tr><td><a href="https://inakacloud.com/posts/oci-initial-setup/">OCIを使い始めるときに決めること｜ホームリージョン・コンパートメント・IAM・Budget</a></td><td>ブログ</td></tr>
+<tr><td><a href="https://zenn.dev/nakk/articles/oracle-ai-world-2026-deep-trust">AIエージェントのデータアクセスはデータベース側で守る：Oracle AI World 2026 の Deep Trust</a></td><td>Zenn</td></tr>
+<tr><td><a href="https://zenn.dev/nakk/articles/ai-agent-3c-checklist">AIエージェントに業務を任せる前の確認項目：Context・Control・Connectivity</a></td><td>Zenn</td></tr>
+<tr><td><a href="https://inakacloud.com/posts/oracle-ai-forum-2026-report/">Oracle AI Forum 2026 参加レポート｜AIエージェントに業務を任せるための3つの条件</a></td><td>ブログ</td></tr>
 <!-- BLOG-POST-LIST:END -->
 </table>
