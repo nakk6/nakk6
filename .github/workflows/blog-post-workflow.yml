@@ -1,0 +1,37 @@
+# プロフィールの README の「記事」の表を、ブログと Zenn の RSS から週1回書き換える
+# 部品: gautamkrishnar/blog-post-workflow（版は 1.9.8 にコミットの SHA で固定。上げるときは SHA を差し替える）
+name: 記事の一覧を更新する
+
+on:
+  schedule:
+    # 毎週土曜 22:00（日本時間）= 土曜 13:00（UTC）。土曜に出した記事が、その日のうちに載る
+    - cron: "0 13 * * 6"
+  # Actions の画面から手動でも動かせる
+  workflow_dispatch:
+
+# このリポジトリの中身（README）を書き換えるだけの権限
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      # actions/checkout v6.1.0
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+
+      # gautamkrishnar/blog-post-workflow 1.9.8
+      - uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b
+        with:
+          # ブログ（記事だけの RSS）と Zenn。feed_names は同じ順番で、表の「掲載先」に入る
+          feed_list: "https://inakacloud.com/posts/index.xml,https://zenn.dev/nakk/feed"
+          feed_names: "ブログ,Zenn"
+          # 2つの RSS を合わせて6本
+          max_post_count: 6
+          # README の表の1行。Markdown の表は範囲の印（HTML のコメントの行）で切れるので、HTML の表の行にする
+          # （GitHub の Markdown API で表示を確認済み。見出しの行と <table> は README 側に書いてある）
+          template: "<tr><td><a href=\"$url\">$title</a></td><td>$feedName</td></tr>$newline"
+          commit_message: "記事の一覧を更新"
+          # コミットした人は GitHub Actions のボット（本名・個人のアドレスを出さない）
+          committer_username: "github-actions[bot]"
+          committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
