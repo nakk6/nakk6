@@ -1,4 +1,4 @@
-# プロフィールの README の「記事」の表を、ブログと Zenn の RSS から週1回書き換える
+# プロフィールの README の「記事」の表を、ブログ・Zenn・Qiita の RSS から週1回書き換える
 # 部品: gautamkrishnar/blog-post-workflow（版は 1.9.8 にコミットの SHA で固定。上げるときは SHA を差し替える）
 name: 記事の一覧を更新する
 
@@ -23,10 +23,10 @@ jobs:
       # gautamkrishnar/blog-post-workflow 1.9.8
       - uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b
         with:
-          # ブログ（記事だけの RSS）と Zenn。feed_names は同じ順番で、表の「掲載先」に入る
-          feed_list: "https://inakacloud.com/posts/index.xml,https://zenn.dev/nakk/feed"
-          feed_names: "ブログ,Zenn"
-          # 2つの RSS を合わせて10本
+          # ブログ（記事だけの RSS）・Zenn・Qiita（Atom）。feed_names は同じ順番で、表の「掲載先」に入る
+          feed_list: "https://inakacloud.com/posts/index.xml,https://zenn.dev/nakk/feed,https://qiita.com/nakk6/feed"
+          feed_names: "ブログ,Zenn,Qiita"
+          # 3つの RSS を合わせて10本
           max_post_count: 10
           # README の表の1行。Markdown の表は範囲の印（HTML のコメントの行）で切れるので、HTML の表の行にする
           # （GitHub の Markdown API で表示を確認済み。見出しの行と <table> は README 側に書いてある）

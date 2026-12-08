@@ -1,8 +1,8 @@
 ![nakk / inakacloud.com](assets/banner.svg)
 
-[ブログ](https://inakacloud.com/) ｜ [Zenn](https://zenn.dev/nakk)
+[ブログ](https://inakacloud.com/) ｜ [Zenn](https://zenn.dev/nakk) ｜ [Qiita](https://qiita.com/nakk6)
 
-OCI（Oracle Cloud Infrastructure）を中心に、クラウドの構築で試したことや気づいたことをブログと Zenn に書いています。
+OCI（Oracle Cloud Infrastructure）を中心に、クラウドの構築で試したことや気づいたことをブログ・Zenn・Qiita に書いています。
 
 ## 記事
 
